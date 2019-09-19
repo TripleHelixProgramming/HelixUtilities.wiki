@@ -56,3 +56,6 @@ VAPOR_Practice1.csv
 VAPOR_Elimination1.csv
 VAPOR_Practice4.csv
 ```
+
+# Example Log
+![](https://i.imgur.com/WomE1iv.png)
