@@ -9,7 +9,7 @@ The name is what the name of the column will be for that data in the csv file an
 ```java
 public void addSource(String name, Supplier<Object> supplier)
 public void addDoubleSource(String name, Supplier<Double> supplier)
-public void adFloatSource(String name, Supplier<Float> supplier)
+public void addFloatSource(String name, Supplier<Float> supplier)
 public void addShortSource(String name, Supplier<Short> supplier)
 public void addIntegerSource(String name, Supplier<Integer> supplier)
 public void addLongSource(String name, Supplier<Long> supplier)
