@@ -23,3 +23,6 @@ VAPOR_Practice1Events.txt
 VAPOR_Elimination1Events.txt
 VAPOR_Practice4Events.txt
 ```
+
+# Example Log
+![](https://i.imgur.com/0HgcPgl.png)
