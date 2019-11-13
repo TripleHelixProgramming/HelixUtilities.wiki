@@ -82,7 +82,7 @@ autonomousCommand = new PathFollower(new RightTurn());
 ```
 
 # Tuning
-For tuning you'll need 2 paths, on that drives straight and one that turns. We like to do something like 4 feet forward for one and a 89.99 degree turn that goes 3 feet forward and 3 feet to the right for the second.
+For tuning you'll need 2 paths, one that drives straight and one that turns. We like to do something like 4 feet forward for one and a 89.99 degree turn that goes 3 feet forward and 3 feet to the right for the second.
 
 The first thing you'll tune is the distance PID controller by running the straight path that you generated. 
 1. The first time you run the path the robot is going to move, even with all 0's for the PID gains. The reason for this is because HelixFollower is going to pass back the uncorrected/expected velocity outputs for each trajectory point.
