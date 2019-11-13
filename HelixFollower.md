@@ -96,7 +96,7 @@ Next we'll tune the heading PID controller by running the turning path that you 
 4. Keep playing with this value until you're happy with the robot consistently turning the same amount. HelixFollower automatically pushes a "Heading Path Error" value to the SmartDashboard that you can use to track the error of the heading.
 
 # Running your path in different directions
-HelixFollower provides the ability to mirror (flip the left and right direction) and reverse (robot drives the path but with the robot backwards).
+HelixFollower provides the ability to mirror (flip the left and right direction) and reverse (robot drives the path but with the robot backwards) your path.
 
 ## Mirror
 ```java
