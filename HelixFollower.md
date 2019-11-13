@@ -66,9 +66,9 @@ public class PathFollower extends HelixFollower {
 
     @Override
     public void useOutputs(double left, double right) {
-        // Here we will use the values in FPS and send them off to our drivetrain. In this example the max velocity
-        // of our drivetrain is 12 FPS. We are dividing the two provided parameters by the max veocity to convert them
-        // into a percentage and sending them off to our drivetrain.
+        // Here we will use the provided parameters in FPS and send them off to our drivetrain. In this example 
+        // the max velocity of our drivetrain is 12 FPS. We are dividing the two provided parameters by the max 
+        // veocity to convert them into a percentage and sending them off to our drivetrain.
         drivetrain.setRawPercentOutput(left/12.0, right/12.0);
     }
 }
