@@ -74,7 +74,7 @@ public class PathFollower extends HelixFollower {
 }
 ```
 
-# Running Paths
+# Running paths
 To run a path you'll create a new PathFollower instance and pass in the desired path to run.
 
 ``` java
@@ -94,3 +94,21 @@ Next we'll tune the heading PID controller by running the turning path that you 
 2. First you'll want to adjust the wheel base setting in your BobTrajectory configuration, by increasing the wheel base you'll make the robot turn more and by decreasing it you'll make the robot turn less. Adjust this value and regenerate your paths and rerun them until your robot seems to be semi doing what it should.
 3. Next you'll want to start adding in some P gain to your headingController PIDController (first parameter).
 4. Keep playing with this value until you're happy with the robot consistently turning the same amount. HelixFollower automatically pushes a "Heading Path Error" value to the SmartDashboard that you can use to track the error of the heading.
+
+# Running your path in different directions
+HelixFollower provides the ability to mirror (flip the left and right direction) and reverse (robot drives the path but with the robot backwards).
+
+## Mirror
+```java
+autonomousCommand = new PathFollower(new RightTurn()).mirror();
+```
+
+## Reverse
+```java
+autonomousCommand = new PathFollower(new RightTurn()).reverse();
+```
+
+## Both
+```java
+autonomousCommand = new PathFollower(new RightTurn()).mirror().reverse();
+```
