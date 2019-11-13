@@ -55,7 +55,7 @@ public class PathFollower extends HelixFollower {
     @Override
     public double getCurrentDistance() {
         // Here we need to return the overall robot distance traveled in FEET in this example we are averaging 
-           the two sides of the drivetrain to give is the robot's distance travelled
+        // the two sides of the drivetrain to give is the robot's distance travelled
         return (drivetrain.getLeftPosition() + drivetrain.getRightPosition()) / 2.0;
     }
 
@@ -68,8 +68,16 @@ public class PathFollower extends HelixFollower {
     @Override
     public void useOutputs(double left, double right) {
         // Here we will use the values in FPS and send them off to our drivetrain. In this example the max velocity
-           of our drivetrain is 12 FPS. We are dividing the two provided parameters by the max veocity to convert them
-           into a percentage and sending them off to our drivetrain.
+        // of our drivetrain is 12 FPS. We are dividing the two provided parameters by the max veocity to convert them
+        // into a percentage and sending them off to our drivetrain.
         drivetrain.setRawPercentOutput(left/12.0, right/12.0);
     }
 }
+```
+
+# Running Paths
+To run a path you'll create a new PathFollower instance and pass in the desired path to run.
+
+``` java
+autonomousCommand = new PathFollower(new RightTurn());
+```
