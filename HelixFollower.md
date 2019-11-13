@@ -88,6 +88,7 @@ The first thing you'll tune is the distance PID controller by running the straig
 1. The first time you run the path the robot is going to move, even with all 0's for the PID gains. The reason for this is because HelixFollower is going to pass back the uncorrected/expected velocity outputs for each trajectory point.
 2. Once you verify that your robot moves you'll want to start adding in a P gain to the distanceController PIDController (first parameter).
 3. Keep playing with this value until you're happy with the robot consistently going the same distance. HelixFollower automatically pushes a "Distance Path Error" value to the SmartDashboard that you can use to track the error of the travel distance.
+4. If your robot is consistently going the same distance, but not the correct distance you'll need to adjust the conversion from encoder units to feet. The robot thinks it is going the correct distance but the logical to the physical relationship is off.
 
 Next we'll tune the heading PID controller by running the turning path that you generated.
 1. The first time you run the path the robot should attempt to turn, but it likely will not turn enough.
