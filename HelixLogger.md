@@ -1,5 +1,19 @@
 HelixLogger is a logging tool used to log data to a csv file located on the roboRIO.
 
+# Set up dependencies
+1. Add the following to your `build.gradle`, This allows you to pull the dependencies needed from a github repository:
+
+```
+   repositories {
+      jcenter()
+      maven { url "https://jitpack.io" }
+   }
+```
+2. Add these lines to the dependencies block: 
+```
+    compile 'com.github.TripleHelixProgramming:HelixUtilities:master-SNAPSHOT'
+```
+
 # Setup
 The first thing you will need to do before you start logging data is setup what data the logger will save.
 To do this you'll access the Singleton instance of HelixLogger and add Sources to it. There are several different source options provided.
