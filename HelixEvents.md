@@ -1,5 +1,19 @@
 HelixEvents is an event logging tool use to log event messages.
 
+# Set up dependencies
+1. Add the following to your `build.gradle`, This allows you to pull the dependencies needed from a github repository:
+
+```
+   repositories {
+      jcenter()
+      maven { url "https://jitpack.io" }
+   }
+```
+2. Add these lines to the dependencies block: 
+```
+    compile 'com.github.TripleHelixProgramming:HelixUtilities:master-SNAPSHOT'
+```
+
 # Starting The Logger
 First you'll need to start the Logger. To do this you'll make a call to the HelixEvents singleton instance, we like to do this at the beginning of the autonomous period.
 
