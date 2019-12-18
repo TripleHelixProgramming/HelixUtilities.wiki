@@ -11,7 +11,7 @@ HelixLogger is a logging tool used to log data to a csv file located on the robo
 ```
 2. Add these lines to the dependencies block: 
 ```
-    compile 'com.github.TripleHelixProgramming:HelixUtilities:master-SNAPSHOT'
+    compile 'com.github.TripleHelixProgramming:HelixUtilities:2020-SNAPSHOT'
 ```
 
 # Setup
