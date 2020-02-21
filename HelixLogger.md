@@ -11,33 +11,25 @@ HelixLogger is a logging tool used to log data to a csv file located on the robo
 ```
 2. Add these lines to the dependencies block: 
 ```
-    compile 'com.github.TripleHelixProgramming:HelixUtilities:2020-SNAPSHOT'
+    compile 'com.github.TripleHelixProgramming:HelixUtilities:2020.1'
 ```
 
 # Setup
 The first thing you will need to do before you start logging data is setup what data the logger will save.
-To do this you'll access the Singleton instance of HelixLogger and add Sources to it. There are several different source options provided.
+To do this you'll access the Singleton instance of HelixLogger and add Sources to it.
 
 The name is what the name of the column will be for that data in the csv file and the Supplier is where the data will be grabbed when the logger is told to log data.
 
 ```java
 public void addSource(String name, Supplier<Object> supplier)
-public void addDoubleSource(String name, Supplier<Double> supplier)
-public void addFloatSource(String name, Supplier<Float> supplier)
-public void addShortSource(String name, Supplier<Short> supplier)
-public void addIntegerSource(String name, Supplier<Integer> supplier)
-public void addLongSource(String name, Supplier<Long> supplier)
-public void addBooleanSource(String name, Supplier<Boolean> supplier)
-public void addStringSource(String name, Supplier<String> supplier)
-public void addCharacterSource(String name, Supplier<Character> supplier)
 ```
 
 ```java
-HelixLogger.getInstance().addDoubleSource("TOTAL CURRENT", pdp::getTotalCurrent);
-HelixLogger.getInstance().addDoubleSource("DRIVETRAIN LEFT VOLTAGE", left::getMotorOutputVoltage);
-HelixLogger.getInstance().addIntegerSource("DRIVETRAIN LEFT VELOCITY", this::getLeftVelocity);
-HelixLogger.getInstance().addDoubleSource("DRIVETRAIN RIGHT VOLTAGE", right::getMotorOutputVoltage);
-HelixLogger.getInstance().addIntegerSource("DRIVETRAIN RIGHT VELOCITY", this::getRightVelocity);
+HelixLogger.getInstance().addSource("TOTAL CURRENT", pdp::getTotalCurrent);
+HelixLogger.getInstance().addSource("DRIVETRAIN LEFT VOLTAGE", left::getMotorOutputVoltage);
+HelixLogger.getInstance().addSource("DRIVETRAIN LEFT VELOCITY", this::getLeftVelocity);
+HelixLogger.getInstance().addSource("DRIVETRAIN RIGHT VOLTAGE", right::getMotorOutputVoltage);
+HelixLogger.getInstance().addSource("DRIVETRAIN RIGHT VELOCITY", this::getRightVelocity);
 ````
 
 # Starting The Logger
