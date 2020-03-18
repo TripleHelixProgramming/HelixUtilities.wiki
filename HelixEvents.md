@@ -11,7 +11,7 @@ HelixEvents is an event logging tool use to log event messages.
 ```
 2. Add these lines to the dependencies block: 
 ```
-    compile 'com.github.TripleHelixProgramming:HelixUtilities:2020-SNAPSHOT'
+    compile 'com.github.TripleHelixProgramming:HelixUtilities:v2020.1'
 ```
 
 # Starting The Logger
